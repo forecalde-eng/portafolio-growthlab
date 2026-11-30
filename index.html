@@ -4,83 +4,79 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fausto Recalde — Full-Stack & Automatización con IA</title>
-<meta name="description" content="Desarrollador Full-Stack y especialista en automatización con IA. Sistemas de WhatsApp + n8n + CRM en producción con clientes reales.">
-<meta name="theme-color" content="#08080A">
-<link rel="canonical" href="https://portafolio.dreamcode.space/">
+<meta name="description" content="Desarrollador Full-Stack y especialista en automatización con IA. Sitios web, bots de WhatsApp y un CRM propio en producción con clientes reales.">
+<meta name="theme-color" content="#050814">
+<link rel="canonical" href="https://portafolio.growthlab-ai.space/">
 <meta name="author" content="Fausto Recalde">
 
 <!-- Tarjeta de previsualización al compartir el enlace (WhatsApp, LinkedIn, X, Slack).
      EDITAR: si cambias de dominio, actualiza las tres URL absolutas de aquí abajo. -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://portafolio.dreamcode.space/">
+<meta property="og:url" content="https://portafolio.growthlab-ai.space/">
 <meta property="og:site_name" content="Fausto Recalde">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Fausto Recalde — Full-Stack &amp; Automatización con IA">
 <meta property="og:description" content="Sitios web en producción, una app con 100K+ descargas y agentes de IA que atienden por WhatsApp, califican y agendan solos.">
-<meta property="og:image" content="https://portafolio.dreamcode.space/assets/og.jpg">
+<meta property="og:image" content="https://portafolio.growthlab-ai.space/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Portafolio de Fausto Recalde: Full-Stack y automatización con IA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fausto Recalde — Full-Stack &amp; Automatización con IA">
 <meta name="twitter:description" content="Sitios web en producción, una app con 100K+ descargas y agentes de IA que atienden por WhatsApp, califican y agendan solos.">
-<meta name="twitter:image" content="https://portafolio.dreamcode.space/assets/og.jpg">
+<meta name="twitter:image" content="https://portafolio.growthlab-ai.space/assets/og.jpg">
 
 <!-- Favicon inline: sin petición extra y sin archivo suelto -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308080A'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2325D366'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050814'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2348BED7'/%3E%3C/svg%3E">
 
-<!-- Inter como mejora progresiva: si no hay internet, cae al system font sin bloquear el render -->
+<!-- Fuentes como mejora progresiva: si no cargan, cae a Georgia / system font sin bloquear el render -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
 
 <style>
 /* ============================================================
-   TOKENS — cambia aquí los colores y toda la página se adapta
+   TOKENS — colores de la guía de identidad GrowthLab AI (nov 2026)
    ============================================================ */
 :root{
-  --bg:#08080A;
-  --surface:#101014;
-  --surface-2:#16161C;
-  --line:#24242E;
-  --line-soft:#1B1B23;
-  --text:#F4F4F7;
-  --muted:#9797A6;
-  --muted-2:#6C6C7A;
+  --bg:#050814;          /* fondo principal */
+  --bg-2:#070B18;        /* fondo alterno */
+  --surface:#0F1423;     /* tarjetas / superficie */
+  --line:#1C2338;
+  --text:#FFFFFF;
+  --text-2:#D8DCE6;      /* texto secundario */
+  --text-3:#C4C9D3;      /* texto auxiliar */
+  --dim:#7E879C;         /* metadatos en mono */
 
-  --wa:#25D366;          /* verde WhatsApp — todo lo del bot */
-  --accent:#7C5CFF;      /* violeta tech — todo lo demás */
-  --accent-2:#38BDF8;
+  --cyan:#48BED7;        /* acento principal */
+  --purple:#C057D5;      /* acento de detalle */
+  --wa:#25D366;          /* reservado para WhatsApp */
+  --grad:linear-gradient(90deg,var(--cyan),var(--purple));
 
-  --radius:16px;
-  --radius-sm:10px;
   --maxw:1180px;
-
-  --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
-  line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;
+  line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
 img{max-width:100%;display:block}
 a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+@media(min-width:760px){.wrap{padding:0 28px}}
 
-/* --- Tipografía fluida --- */
-h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.025em;font-weight:700}
-h1{font-size:clamp(1.55rem,8vw,4rem);font-weight:800;letter-spacing:-.04em}
-h2{font-size:clamp(1.6rem,4.2vw,2.6rem);font-weight:700}
-h3{font-size:clamp(1.05rem,2.4vw,1.3rem)}
-p{margin:0}
-
-.eyebrow{
-  font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--muted-2);
-}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.ul{text-decoration:none;border-bottom:1px solid var(--purple);padding-bottom:2px;transition:border-color .2s}
+.ul:hover{border-color:var(--cyan)}
+.ul.wa{border-color:var(--wa)}
 
 /* ============================================================
    NAV
@@ -89,152 +85,101 @@ p{margin:0}
   position:sticky;top:0;z-index:60;
   /* Fondo opaco a propósito: backdrop-filter rompe el compositing y pinta
      la página en negro al hacer scroll en algunos navegadores. */
-  background:var(--bg);
-  border-bottom:1px solid transparent;transition:border-color .25s ease;
+  background:var(--bg);border-bottom:1px solid var(--line);
 }
-.nav.stuck{border-bottom-color:var(--line-soft)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-.02em;font-size:.95rem}
-.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.14)}
-.nav-links{display:none;gap:26px;font-size:.87rem;color:var(--muted)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--serif);font-size:1.45rem;text-decoration:none}
+.brand i{color:var(--cyan);font-style:normal}
+.nav-links{display:none;gap:28px;font-size:.88rem;color:var(--text-3)}
 .nav-links a{text-decoration:none;transition:color .2s}
 .nav-links a:hover{color:var(--text)}
 @media(min-width:820px){.nav-links{display:flex}}
 
 /* ============================================================
-   BOTONES
-   ============================================================ */
-.btn{
-  display:inline-flex;align-items:center;gap:9px;
-  padding:13px 22px;border-radius:999px;border:1px solid transparent;
-  font-size:.92rem;font-weight:600;text-decoration:none;cursor:pointer;
-  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease;
-}
-.btn-primary{background:var(--wa);color:#04140A;box-shadow:0 8px 30px -10px rgba(37,211,102,.6)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px -12px rgba(37,211,102,.75)}
-.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
-.btn-ghost:hover{border-color:#3A3A48;background:var(--surface);transform:translateY(-2px)}
-.btn-sm{padding:10px 17px;font-size:.85rem}
-
-/* ============================================================
    HERO
    ============================================================ */
-.hero{position:relative;padding:74px 0 82px;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:-30% -20% auto -20%;height:640px;pointer-events:none;
-  background:
-    radial-gradient(46% 52% at 22% 30%,rgba(124,92,255,.20),transparent 66%),
-    radial-gradient(40% 46% at 78% 18%,rgba(37,211,102,.13),transparent 66%);
-  filter:blur(6px);
+.hero{display:grid;grid-template-columns:1fr;gap:48px;padding:56px 0 64px}
+@media(min-width:960px){.hero{grid-template-columns:1.35fr .9fr;gap:64px;padding:88px 0 76px}}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);line-height:1.02;margin-top:22px}
+.hero h1 em{color:var(--cyan)}
+.lead{margin-top:28px;max-width:46ch;color:var(--text-3);font-size:1.08rem}
+.cta{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;margin-top:38px}
+.btn{
+  display:inline-block;background:var(--cyan);color:#04161B;padding:14px 22px;border-radius:6px;
+  text-decoration:none;font-weight:600;font-size:.95rem;transition:background .2s;
 }
-.hero>*{position:relative}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:8px;margin-bottom:24px;
-  padding:6px 13px 6px 9px;border-radius:999px;
-  border:1px solid var(--line);background:var(--surface);
-  font-size:.78rem;color:var(--muted);font-weight:500;
-}
-.pulse{width:7px;height:7px;border-radius:50%;background:var(--wa);animation:pulse 2.2s infinite}
-@keyframes pulse{
-  0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}
-  70%{box-shadow:0 0 0 8px rgba(37,211,102,0)}
-  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
-}
-.hero h1{max-width:24ch;text-wrap:balance}
-.hero h1 .grad{
-  background:linear-gradient(100deg,var(--wa) 0%,var(--accent-2) 48%,var(--accent) 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero-sub{margin-top:20px;font-size:clamp(1.02rem,2.4vw,1.28rem);color:var(--muted);max-width:46ch;font-weight:450}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn:hover{background:#6FD0E3}
 
-.stats{
-  display:grid;grid-template-columns:1fr;gap:1px;margin-top:52px;
-  background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;
+.log{align-self:end}
+@media(min-width:960px){.log{border-left:1px solid var(--line);padding-left:32px}}
+.log h2{margin-bottom:16px}
+.row{
+  display:grid;grid-template-columns:14px 1fr auto;gap:12px;align-items:baseline;
+  padding:13px 0;border-top:1px dashed var(--line);text-decoration:none;
 }
-@media(min-width:640px){.stats{grid-template-columns:repeat(3,1fr)}}
-.stat{background:var(--surface);padding:22px 24px}
-.stat-n{font-size:clamp(1.5rem,3.6vw,2rem);font-weight:800;letter-spacing:-.03em}
-.stat-n.g{color:var(--wa)}
-.stat-l{font-size:.83rem;color:var(--muted);margin-top:3px}
+a.row:hover b{color:var(--cyan)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(72,190,215,.12)}
+.dot.wip{background:var(--purple);box-shadow:0 0 0 4px rgba(192,87,213,.14)}
+.row b{font-weight:500;font-size:.95rem;transition:color .2s}
+.row small{display:block;color:var(--dim);font-size:.8rem}
+.row .mono{text-transform:none;white-space:nowrap}
+
+/* --- Franja de cifras --- */
+.ledger{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.ledger::before{content:"";position:absolute;left:0;top:-1px;width:120px;height:1px;background:var(--grad)}
+@media(min-width:760px){.ledger{grid-template-columns:repeat(3,1fr)}}
+.ledger div{padding:26px 0;border-top:1px solid var(--line)}
+.ledger div:first-child{border-top:0}
+@media(min-width:760px){
+  .ledger div{border-top:0;border-left:1px solid var(--line);padding:30px 0 30px 28px}
+  .ledger div:first-child{border-left:0;padding-left:0}
+}
+.ledger strong{display:block;font-family:var(--serif);font-weight:400;font-size:3rem;line-height:1;margin-bottom:8px}
+.ledger strong span{color:var(--cyan)}
 
 /* ============================================================
    SECCIONES
    ============================================================ */
-section{padding:76px 0}
-.sec-head{max-width:60ch;margin-bottom:40px}
-.sec-head h2{margin-top:12px}
-.sec-head p{margin-top:14px;color:var(--muted);font-size:1.02rem}
+section{padding:84px 0 24px}
+.sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:40px}
+.sec-h h2{font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.05;max-width:18ch}
+.sec-h p{color:var(--text-3);max-width:48ch;margin-top:14px}
 
-/* --- Cards de proyectos --- */
-.grid-3{display:grid;grid-template-columns:1fr;gap:20px}
-@media(min-width:760px){.grid-3{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1040px){.grid-3{grid-template-columns:repeat(3,1fr)}}
-
-.card{
-  display:flex;flex-direction:column;
-  background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius);
-  overflow:hidden;text-decoration:none;
-  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+/* --- Proyectos (casos numerados) --- */
+.case{
+  display:grid;grid-template-columns:1fr;gap:18px;padding:36px 0;border-top:1px solid var(--line);align-items:start;
 }
-.card:hover{transform:translateY(-5px);border-color:#33333F;box-shadow:0 22px 50px -26px rgba(0,0,0,.9)}
-.shot{position:relative;background:#0C0C10;border-bottom:1px solid var(--line-soft)}
-.shot-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#0A0A0E;border-bottom:1px solid var(--line-soft)}
-.shot-bar i{width:9px;height:9px;border-radius:50%;background:#2A2A34;display:block}
-.shot-url{
-  margin-left:8px;flex:1;min-width:0;font-size:.68rem;color:var(--muted-2);
-  background:#121218;border-radius:5px;padding:3px 9px;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-}
-.shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center}
-.card-body{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
-.card-body h3{letter-spacing:-.02em}
-.card-body p{color:var(--muted);font-size:.9rem}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.tag{
-  font-size:.7rem;font-weight:600;letter-spacing:.03em;color:var(--muted);
-  border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--surface-2);
-}
-.card-link{
-  margin-top:auto;padding-top:14px;font-size:.87rem;font-weight:600;color:var(--wa);
-  display:inline-flex;align-items:center;gap:6px;
-}
-.card:hover .card-link .arr{transform:translateX(4px)}
-.arr{transition:transform .2s ease;display:inline-block}
+@media(min-width:900px){.case{grid-template-columns:80px minmax(0,1fr) minmax(0,1.25fr);gap:36px;padding:44px 0}}
+.case .n{font-family:var(--serif);font-size:2.6rem;line-height:.9;color:transparent;-webkit-text-stroke:1px #3A4563}
+@media(min-width:900px){.case .n{font-size:3.4rem}}
+.case h3{font-size:2rem;line-height:1.1}
+.case p{color:var(--text-3);margin-top:12px;font-size:.95rem;max-width:42ch}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:22px 0 0}
+dt{font-family:var(--mono);font-size:.7rem;color:var(--dim);text-transform:uppercase;letter-spacing:.05em;padding-top:3px}
+dd{margin:0;font-size:.88rem;color:var(--text-2)}
+.st{color:var(--cyan)}
+.st.wip{color:var(--purple)}
+.go{display:inline-block;margin-top:22px;font-size:.92rem}
+.case figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.case figure img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+.case figure figcaption{padding:9px 14px;border-top:1px solid var(--line)}
+.case figure a{display:block;text-decoration:none}
 
 /* ============================================================
-   CRANIUMFIT — la sección con más peso
+   SISTEMAS DE IA
    ============================================================ */
-.feature{
-  position:relative;
-  background:
-    radial-gradient(70% 90% at 50% 0%,rgba(37,211,102,.07),transparent 62%),
-    var(--surface);
-  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
-}
-.feature-head{text-align:center;max-width:64ch;margin:0 auto 46px}
-.feature-head h2{margin-top:12px;font-size:clamp(1.8rem,4.8vw,3rem)}
-.feature-head p{margin-top:16px;color:var(--muted);font-size:1.05rem}
-.live{
-  display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
-  background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.28);
-  color:var(--wa);font-size:.78rem;font-weight:600;letter-spacing:.02em;
-}
-.duo{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
-@media(min-width:1000px){.duo{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:34px}}
-.blk-label{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.blk-num{
-  width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;
-  background:var(--surface-2);border:1px solid var(--line);font-size:.75rem;font-weight:700;color:var(--muted);
-}
-.blk-label h3{font-size:1rem;letter-spacing:-.01em}
-.blk-note{margin-top:14px;color:var(--muted);font-size:.88rem;line-height:1.6}
+.systems{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:60px;padding-bottom:84px}
+.by{display:flex;align-items:center;gap:12px}
+.by img{height:30px;width:auto}
+.duo{display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+@media(min-width:1000px){.duo{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px}}
+.blk-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.blk-h h3{font-size:1.6rem}
+.note{margin-top:16px;color:var(--text-3);font-size:.9rem;line-height:1.65}
+.live{color:var(--wa)}
 
 /* --- Mockup WhatsApp --- */
-.phone{
-  background:#0B141A;border:1px solid var(--line);border-radius:18px;overflow:hidden;
-  box-shadow:0 30px 70px -34px rgba(0,0,0,.95);
-}
+.phone{background:#0B141A;border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .wa-head{display:flex;align-items:center;gap:11px;padding:11px 14px;background:#1F2C33}
 .wa-av{
   width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;
@@ -270,130 +215,61 @@ section{padding:76px 0}
 .wa-input{flex:1;background:#2A3942;border-radius:999px;padding:8px 14px;font-size:.8rem;color:#5F7480}
 .wa-send{width:33px;height:33px;flex:none;border-radius:50%;background:var(--wa);display:grid;place-items:center}
 
-/* --- Mockup CRM --- */
-.crm{
-  background:#0D0D11;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-  box-shadow:0 30px 70px -34px rgba(0,0,0,.95);
-}
-.crm-top{display:flex;align-items:center;gap:8px;padding:9px 13px;background:#0A0A0E;border-bottom:1px solid var(--line-soft)}
-.crm-top i{width:9px;height:9px;border-radius:50%;background:#2A2A34;display:block}
-.crm-top .u{margin-left:8px;font-size:.68rem;color:var(--muted-2);background:#121218;border-radius:5px;padding:3px 9px}
-.crm-grid{display:grid;grid-template-columns:1fr;min-height:400px}
-@media(min-width:700px){.crm-grid{grid-template-columns:minmax(0,1fr) minmax(0,230px)}}
-@media(min-width:1000px){.crm-grid{grid-template-columns:198px minmax(0,1fr) 224px}}
-
-.crm-list{display:none;border-right:1px solid var(--line-soft);background:#0B0B0F;padding:12px 0}
-@media(min-width:1000px){.crm-list{display:block}}
-.crm-search{margin:0 12px 12px;background:#141419;border:1px solid var(--line-soft);border-radius:8px;padding:6px 10px;font-size:.72rem;color:var(--muted-2)}
-.conv{display:flex;gap:9px;padding:9px 12px;cursor:default;border-left:2px solid transparent}
-.conv.on{background:rgba(124,92,255,.09);border-left-color:var(--accent)}
-.av{width:29px;height:29px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:.68rem;font-weight:700;color:#0B0B0F}
-.conv-t{min-width:0;flex:1}
-.conv-n{font-size:.76rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.conv-p{font-size:.68rem;color:var(--muted-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
-.conv-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.conv-h{font-size:.6rem;color:var(--muted-2)}
-.unread{background:var(--wa);color:#04140A;font-size:.58rem;font-weight:800;border-radius:999px;min-width:16px;height:16px;display:grid;place-items:center;padding:0 4px}
-
-.crm-chat{display:flex;flex-direction:column;border-right:1px solid var(--line-soft);min-width:0}
-.crm-chat-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 15px;border-bottom:1px solid var(--line-soft);background:#0B0B0F}
-.crm-chat-h .who{display:flex;align-items:center;gap:9px;min-width:0}
-.crm-chat-b{flex:1;padding:15px;display:flex;flex-direction:column;gap:9px;background:#0D0D11}
-.cm{max-width:78%;font-size:.76rem;line-height:1.45;padding:8px 11px;border-radius:10px}
-.cm.in{align-self:flex-start;background:#181820;border:1px solid var(--line-soft);border-bottom-left-radius:3px}
-.cm.out{align-self:flex-end;background:rgba(37,211,102,.13);border:1px solid rgba(37,211,102,.24);border-bottom-right-radius:3px}
-.cm .who-l{display:block;font-size:.6rem;color:var(--muted-2);margin-bottom:3px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-.crm-chat-f{padding:10px 15px;border-top:1px solid var(--line-soft);background:#0B0B0F}
-.crm-chat-f div{background:#141419;border:1px solid var(--line-soft);border-radius:8px;padding:7px 11px;font-size:.72rem;color:var(--muted-2)}
-
-.crm-side{padding:15px;background:#0B0B0F;min-width:0}
-.side-top{display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px;padding-bottom:14px;border-bottom:1px solid var(--line-soft)}
-.side-av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:.9rem;font-weight:700;color:#0B0B0F;background:linear-gradient(140deg,#7C5CFF,#38BDF8)}
-.side-n{font-size:.86rem;font-weight:600}
-.side-p{font-size:.72rem;color:var(--muted-2)}
-.chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:3px}
-.chip{font-size:.63rem;font-weight:600;padding:3px 8px;border-radius:999px}
-.chip.ok{background:rgba(37,211,102,.13);color:var(--wa);border:1px solid rgba(37,211,102,.3)}
-.chip.cal{background:rgba(56,189,248,.13);color:var(--accent-2);border:1px solid rgba(56,189,248,.3)}
-.attrs{margin-top:14px;display:flex;flex-direction:column;gap:0}
-.attr{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:.72rem}
-.attr:last-child{border-bottom:0}
-.attr b{font-weight:600;color:var(--text);text-align:right}
-.attr span{color:var(--muted-2)}
-.side-label{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);font-weight:600;margin:14px 0 6px}
+/* --- Capturas del CRM --- */
+.shot{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.shot img{width:100%;height:auto}
+.shot+.shot{margin-top:14px}
+.crm-list{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.crm-list{grid-template-columns:1fr 1fr;column-gap:28px}}
+.crm-list li{padding:9px 0;border-top:1px dashed var(--line);font-size:.9rem;color:var(--text-2)}
+.crm-list li span{font-family:var(--mono);font-size:.7rem;color:var(--dim);margin-right:10px}
 
 /* ============================================================
-   APPS
+   APP
    ============================================================ */
-.app{
-  display:grid;grid-template-columns:1fr;gap:26px;align-items:center;
-  background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius);
-  padding:26px;
-}
-@media(min-width:880px){.app{grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;padding:34px}}
-.app-head{display:flex;align-items:center;gap:15px;margin-bottom:18px}
-.app-icon{
-  width:62px;height:62px;flex:none;border-radius:15px;border:1px solid var(--line);
-  background:var(--surface-2);
-}
-.app-title{font-size:1.25rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-.app-dev{font-size:.83rem;color:var(--muted-2);margin-top:2px}
-.app-p{color:var(--muted);font-size:.95rem;max-width:52ch}
-.app-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:20px 0 22px;
-  background:var(--line-soft);border:1px solid var(--line-soft);border-radius:12px;overflow:hidden}
-.kpi{background:var(--surface-2);padding:14px 12px;text-align:center}
-.kpi-n{font-size:1.15rem;font-weight:800;letter-spacing:-.02em}
-.kpi-n.g{color:var(--wa)}
-.kpi-l{font-size:.7rem;color:var(--muted-2);margin-top:2px}
-.app-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
-.app-shots img{
-  width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);
-}
+.app{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+@media(min-width:900px){.app{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px}}
+.app-head{display:flex;align-items:center;gap:16px}
+.app-icon{width:64px;height:64px;flex:none;border-radius:15px;border:1px solid var(--line)}
+.app-head h3{font-size:2rem;line-height:1.1}
+.app p{color:var(--text-3);margin-top:20px;max-width:50ch}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);margin:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpis div{padding:18px 0 18px 18px;border-left:1px solid var(--line)}
+.kpis div:first-child{border-left:0;padding-left:0}
+.kpis strong{display:block;font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1;margin-bottom:6px}
+.kpis strong span{color:var(--cyan)}
+.app-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.app-shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 
 /* ============================================================
    STACK
    ============================================================ */
-.stack-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:620px){.stack-grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:960px){.stack-grid{grid-template-columns:repeat(5,1fr)}}
-.tech{
-  display:flex;flex-direction:column;gap:9px;padding:18px 16px;
-  background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
-  transition:border-color .22s ease,transform .22s ease,background .22s ease;
-}
-.tech:hover{border-color:#33333F;transform:translateY(-3px);background:var(--surface-2)}
-.tech svg{width:24px;height:24px;flex:none}
-.tech-n{font-size:.86rem;font-weight:600;letter-spacing:-.01em}
-.tech-d{font-size:.72rem;color:var(--muted-2);line-height:1.4}
+.stack{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media(min-width:700px){.stack{grid-template-columns:1fr 1fr;column-gap:40px}}
+.stack div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.stack b{font-weight:500}
+.stack span{color:var(--text-3);font-size:.9rem;text-align:right}
 
 /* ============================================================
-   FOOTER
+   CONTACTO
    ============================================================ */
-footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(--surface)}
-.foot{display:flex;flex-direction:column;gap:26px}
-@media(min-width:760px){.foot{flex-direction:row;justify-content:space-between;align-items:flex-end}}
-.foot h2{font-size:clamp(1.4rem,3.4vw,2rem)}
-.foot p{color:var(--muted);margin-top:10px;font-size:.95rem;max-width:40ch}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.link{
-  display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:10px;
-  background:var(--surface-2);border:1px solid var(--line-soft);text-decoration:none;
-  font-size:.87rem;font-weight:500;transition:border-color .2s,transform .2s,background .2s;
-}
-.link:hover{border-color:#3A3A48;transform:translateY(-2px);background:#1C1C24}
-.link svg{width:16px;height:16px;flex:none;opacity:.75}
-.copy{margin-top:38px;padding-top:22px;border-top:1px solid var(--line-soft);font-size:.76rem;color:var(--muted-2)}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:84px 0 40px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--grad);opacity:.6}
+footer h2{font-size:clamp(3rem,9vw,6.5rem);line-height:.95}
+footer h2 em{color:var(--cyan)}
+footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
+.links{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:36px;font-size:1rem}
+.copy{margin-top:72px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 /* ============================================================
    FADE-IN AL SCROLL
    ============================================================ */
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
-  .msg,.typing{animation:none}
-  .pulse,.typing i{animation:none}
+  .msg,.typing,.typing i{animation:none}
   *{transition-duration:.01ms !important}
 }
 </style>
@@ -405,12 +281,11 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
      ========================================================== -->
 <nav class="nav" id="nav">
   <div class="wrap nav-in">
-    <!-- EDITAR: tus iniciales o tu nombre corto -->
-    <span class="brand"><span class="dot"></span>Fausto Recalde</span>
+    <a class="brand" href="#">Fausto Recalde<i>.</i></a>
     <div class="nav-links">
-      <a href="#proyectos">Proyectos</a>
+      <a href="#trabajo">Trabajo</a>
+      <a href="#sistemas">Sistemas de IA</a>
       <a href="#apps">Apps</a>
-      <a href="#craniumfit">Sistema de IA</a>
       <a href="#stack">Stack</a>
       <a href="#contacto">Contacto</a>
     </div>
@@ -420,114 +295,138 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
 <!-- ==========================================================
      1 · HERO
      ========================================================== -->
+<div class="wrap">
 <header class="hero">
-  <div class="wrap">
-    <span class="hero-badge"><span class="pulse"></span> Sistemas en producción, respondiendo ahora mismo</span>
-
-    <!-- EDITAR: tu nombre real -->
-    <h1>Fausto Recalde<br><span class="grad">Full-Stack &amp; Automatización con IA</span></h1>
-
-    <p class="hero-sub">
-      Empecé publicando apps. Hoy construyo sitios que venden y agentes de IA que atienden,
-      califican y agendan solos. No demos: producción con usuarios reales.
+  <div>
+    <span class="mono">Full-stack · Automatización con IA · Quito · Remoto o híbrido (en Quito)</span>
+    <h1>Construyo sitios que venden y agentes que <em>atienden, califican y agendan</em> solos.</h1>
+    <p class="lead">
+      Empecé publicando apps hace más de 7 años. Hoy hago webs para clínicas y negocios,
+      y los sistemas de IA que contestan su WhatsApp. Todo lo que ves aquí está en producción.
     </p>
-
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="#craniumfit">Ver un sistema en vivo <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#proyectos">Proyectos web</a>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><div class="stat-n">7+ años</div><div class="stat-l">Monetizando apps y productos digitales</div></div>
-      <div class="stat"><div class="stat-n g">+$70,000</div><div class="stat-l">En ingresos generados</div></div>
-      <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Agentes de IA atendiendo clientes reales</div></div>
+    <div class="cta">
+      <a class="btn" href="#trabajo">Ver el trabajo</a>
+      <a class="ul wa" href="https://wa.me/593979027033" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
     </div>
   </div>
+
+  <!-- EDITAR: lo que está en producción ahora mismo -->
+  <aside class="log">
+    <h2 class="mono">En producción ahora</h2>
+    <a class="row" href="#sistemas"><i class="dot"></i><div><b>Bot de WhatsApp · CraniumFit</b><small>Atiende, califica y agenda 24/7</small></div><span class="mono">238 / mes</span></a>
+    <a class="row" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener"><i class="dot"></i><div><b>CRM GrowthLab AI</b><small>Embudo, leads y cola de rescate</small></div><span class="mono">multi-clínica</span></a>
+    <a class="row" href="https://drjairogallardo.com/" target="_blank" rel="noopener"><i class="dot"></i><div><b>drjairogallardo.com</b><small>Cirugía de rodilla, Quito</small></div><span class="mono">en vivo</span></a>
+    <a class="row" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener"><i class="dot wip"></i><div><b>drastefanylopez.com</b><small>Otorrinolaringología, Quito</small></div><span class="mono">en revisión</span></a>
+    <a class="row" href="#apps"><i class="dot"></i><div><b>Computer Basic Course</b><small>Google Play · AdMob</small></div><span class="mono">100K+</span></a>
+  </aside>
 </header>
 
+<div class="ledger">
+  <div><strong>7<span>+</span></strong><span class="mono">años publicando apps</span></div>
+  <div><strong><span>$</span>70K<span>+</span></strong><span class="mono">generados con apps</span></div>
+  <div><strong>24<span>/</span>7</strong><span class="mono">agentes atendiendo clientes</span></div>
+</div>
+</div>
+
 <!-- ==========================================================
-     2 · PROYECTOS WEB
+     2 · TRABAJO WEB
      ========================================================== -->
-<section id="proyectos">
+<section id="trabajo">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Proyectos web</span>
-      <h2>Sitios en producción, con clientes pagando</h2>
-      <p>Diseño, desarrollo, ecommerce y mantenimiento. Cada uno está en vivo — ábrelos.</p>
+    <div class="sec-h reveal">
+      <h2>Trabajo reciente, en vivo.</h2>
+      <span class="mono">05 proyectos · ábrelos</span>
     </div>
 
-    <div class="grid-3">
+    <article class="case reveal">
+      <span class="n">01</span>
+      <div>
+        <h3>Dr. Jairo Gallardo</h3>
+        <p>Sitio para un traumatólogo especialista en rodilla: procedimientos, seguros por reembolso y agenda de valoración por WhatsApp.</p>
+        <dl><dt>Cliente</dt><dd>Consultorio privado, Quito</dd><dt>Stack</dt><dd>Web a medida · SEO local · WhatsApp</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <a class="go ul" href="https://drjairogallardo.com/" target="_blank" rel="noopener">drjairogallardo.com ↗</a>
+      </div>
+      <figure><a href="https://drjairogallardo.com/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/gallardo.jpg" alt="Portada del sitio del Dr. Jairo Gallardo" loading="lazy" width="1200" height="750">
+        <figcaption class="mono">drjairogallardo.com</figcaption></a></figure>
+    </article>
 
-      <!-- EDITAR: contexto del proyecto 1 -->
-      <a class="card reveal" href="https://www.christopheranthonysalon.com/" target="_blank" rel="noopener">
-        <div class="shot">
-          <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url">christopheranthonysalon.com</span></div>
-          <img src="assets/salon.jpg" alt="Christopher Anthony Salon" loading="lazy" width="1200" height="750">
-        </div>
-        <div class="card-body">
-          <h3>Christopher Anthony Salon</h3>
-          <p>Salón de belleza en Schaumburg, Illinois. Sitio de marca con reserva de citas online y presencia local optimizada.</p>
-          <div class="tags"><span class="tag">WordPress</span><span class="tag">Booking</span><span class="tag">SEO local</span></div>
-          <span class="card-link">Ver sitio en vivo <span class="arr">→</span></span>
-        </div>
-      </a>
+    <!-- EDITAR: al publicar, cambiar los links al dominio definitivo y el estado a "En producción" (quitar .wip) -->
+    <article class="case reveal">
+      <span class="n">02</span>
+      <div>
+        <h3>Dra. Stefany López</h3>
+        <p>Rinología y rinoplastia ultrasónica en el Hospital de los Valles. Modo oscuro y agenda de valoración.</p>
+        <dl><dt>Cliente</dt><dd>Otorrinolaringóloga, Quito</dd><dt>Stack</dt><dd>Web a medida · Modo oscuro · Agenda</dd><dt>Estado</dt><dd><span class="st wip">● En revisión final</span></dd></dl>
+        <a class="go ul" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener">Ver preview ↗</a>
+      </div>
+      <figure><a href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/stefany.jpg" alt="Portada del sitio de la Dra. Stefany López" loading="lazy" width="1200" height="750">
+        <figcaption class="mono">preview.drastefanylopez.com</figcaption></a></figure>
+    </article>
 
-      <!-- EDITAR: contexto del proyecto 2 -->
-      <a class="card reveal" href="https://valdezrestaurantsupplies.com/" target="_blank" rel="noopener">
-        <div class="shot">
-          <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url">valdezrestaurantsupplies.com</span></div>
-          <img src="assets/valdez.jpg" alt="Valdez Restaurant &amp; Bar Supplies" loading="lazy" width="1200" height="750">
-        </div>
-        <div class="card-body">
-          <h3>Valdez Restaurant Supplies</h3>
-          <p>Distribuidor de equipamiento para restaurantes en Chicago, activo desde 1990. Catálogo de producto y captación de presupuestos.</p>
-          <div class="tags"><span class="tag">WordPress</span><span class="tag">Catálogo</span><span class="tag">Lead gen</span></div>
-          <span class="card-link">Ver sitio en vivo <span class="arr">→</span></span>
-        </div>
-      </a>
+    <article class="case reveal">
+      <span class="n">03</span>
+      <div>
+        <h3>Christopher Anthony Salon</h3>
+        <p>Salón de belleza en Schaumburg, Illinois. Sitio de marca con reserva de citas online y presencia local optimizada.</p>
+        <dl><dt>Cliente</dt><dd>Salón de belleza, Illinois (EE. UU.)</dd><dt>Stack</dt><dd>WordPress · Booking · SEO local</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <a class="go ul" href="https://www.christopheranthonysalon.com/" target="_blank" rel="noopener">christopheranthonysalon.com ↗</a>
+      </div>
+      <figure><a href="https://www.christopheranthonysalon.com/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/salon.jpg" alt="Portada del sitio de Christopher Anthony Salon" loading="lazy" width="1200" height="750">
+        <figcaption class="mono">christopheranthonysalon.com</figcaption></a></figure>
+    </article>
 
-      <!-- EDITAR: contexto del proyecto 3 -->
-      <a class="card reveal" href="https://www.mhmarinedetailing.com/" target="_blank" rel="noopener">
-        <div class="shot">
-          <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url">mhmarinedetailing.com</span></div>
-          <img src="assets/mhmarine.jpg" alt="Magic Hands Marine Detailing" loading="lazy" width="1200" height="750">
-        </div>
-        <div class="card-body">
-          <h3>MH Marine Detailing</h3>
-          <p>Detailing náutico premium. Sitio de servicios con reserva, galería de trabajos y chat de captación integrado.</p>
-          <div class="tags"><span class="tag">Web</span><span class="tag">Reservas</span><span class="tag">Chat</span></div>
-          <span class="card-link">Ver sitio en vivo <span class="arr">→</span></span>
-        </div>
-      </a>
+    <article class="case reveal">
+      <span class="n">04</span>
+      <div>
+        <h3>Valdez Restaurant Supplies</h3>
+        <p>Distribuidor de equipamiento para restaurantes en Chicago, activo desde 1990. Catálogo de producto y captación de presupuestos.</p>
+        <dl><dt>Cliente</dt><dd>Distribuidor, Chicago (EE. UU.)</dd><dt>Stack</dt><dd>WordPress · Catálogo · Lead gen</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <a class="go ul" href="https://valdezrestaurantsupplies.com/" target="_blank" rel="noopener">valdezrestaurantsupplies.com ↗</a>
+      </div>
+      <figure><a href="https://valdezrestaurantsupplies.com/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/valdez.jpg" alt="Portada del sitio de Valdez Restaurant &amp; Bar Supplies" loading="lazy" width="1200" height="750">
+        <figcaption class="mono">valdezrestaurantsupplies.com</figcaption></a></figure>
+    </article>
 
-    </div>
+    <article class="case reveal">
+      <span class="n">05</span>
+      <div>
+        <h3>MH Marine Detailing</h3>
+        <p>Detailing náutico premium. Sitio de servicios con reserva, galería de trabajos y chat de captación integrado.</p>
+        <dl><dt>Cliente</dt><dd>Detailing náutico (EE. UU.)</dd><dt>Stack</dt><dd>Web · Reservas · Chat</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <a class="go ul" href="https://www.mhmarinedetailing.com/" target="_blank" rel="noopener">mhmarinedetailing.com ↗</a>
+      </div>
+      <figure><a href="https://www.mhmarinedetailing.com/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/mhmarine.jpg" alt="Portada del sitio de Magic Hands Marine Detailing" loading="lazy" width="1200" height="750">
+        <figcaption class="mono">mhmarinedetailing.com</figcaption></a></figure>
+    </article>
   </div>
 </section>
 
 <!-- ==========================================================
-     3 · CRANIUMFIT — sección destacada
+     3 · SISTEMAS DE IA (CraniumFit + CRM propio)
      ========================================================== -->
-<section class="feature" id="craniumfit">
+<section class="systems" id="sistemas">
   <div class="wrap">
-
-    <div class="feature-head reveal">
-      <span class="live">🟢 En producción · Cliente real · Respondiendo 24/7</span>
-      <h2>Un agente de IA que atiende, califica y agenda solo</h2>
-      <p>
-        CraniumFit, clínica de neurología infantil. El bot conversa por WhatsApp, pre-califica al paciente
-        y cierra la cita. Cada lead cae ordenado en el CRM. Nadie toca nada en medio.
-      </p>
+    <div class="sec-h reveal">
+      <div>
+        <div class="by"><img src="assets/growthlab-logo.svg" alt="GrowthLab AI" width="108" height="30"></div>
+        <h2 style="margin-top:22px">Sistemas de IA en producción.</h2>
+        <p>
+          CraniumFit, clínica de neurología infantil. El bot conversa por WhatsApp, pre-califica al paciente
+          y agenda la cita. Cada lead cae ordenado en un CRM que construí desde cero.
+        </p>
+      </div>
+      <span class="mono"><span class="live">●</span> Cliente real · 24/7</span>
     </div>
 
     <div class="duo">
-
-      <!-- ---------- BLOQUE A: chatbot WhatsApp ---------- -->
+      <!-- ---------- A · bot de WhatsApp ---------- -->
       <div class="reveal">
-        <div class="blk-label">
-          <span class="blk-num">A</span>
-          <h3>El bot conversando por WhatsApp</h3>
-        </div>
-
+        <div class="blk-h"><span class="mono">A</span><h3>El bot, por WhatsApp</h3></div>
         <div class="phone" id="phone">
           <div class="wa-head">
             <div class="wa-av">🧠</div>
@@ -544,122 +443,46 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
             </div>
           </div>
         </div>
-
-        <p class="blk-note">
+        <p class="note">
           n8n orquesta el flujo contra la WhatsApp Business API. El bot entiende el contexto,
           hace las preguntas de triaje, consulta la agenda real y confirma. Sin humano en medio.
         </p>
       </div>
 
-      <!-- ---------- BLOQUE B: CRM Chatwoot ---------- -->
+      <!-- ---------- B · CRM propio ---------- -->
+      <!-- Capturas reales recortadas: nunca mostrar nombres, teléfonos ni correos de pacientes -->
       <div class="reveal">
-        <div class="blk-label">
-          <span class="blk-num">B</span>
-          <h3>El mismo lead, ya organizado en el CRM</h3>
+        <div class="blk-h"><span class="mono">B</span><h3>El CRM, hecho a medida</h3></div>
+        <div class="shot">
+          <img src="assets/crm-inicio.webp" alt="Panel de inicio del CRM en CraniumFit: 238 personas este mes y en qué etapa está cada una" loading="lazy" width="1540" height="520">
         </div>
-
-        <div class="crm">
-          <div class="crm-top"><i></i><i></i><i></i><span class="u">chatwoot.dreamcode.space</span></div>
-          <div class="crm-grid">
-
-            <!-- Columna 1: conversaciones -->
-            <div class="crm-list">
-              <div class="crm-search">🔍 Buscar conversación</div>
-              <div class="conv on">
-                <div class="av" style="background:linear-gradient(140deg,#7C5CFF,#38BDF8)">MG</div>
-                <div class="conv-t"><div class="conv-n">María G.</div><div class="conv-p">Cita confirmada ✅</div></div>
-                <div class="conv-r"><span class="conv-h">3m</span></div>
-              </div>
-              <div class="conv">
-                <div class="av" style="background:linear-gradient(140deg,#25D366,#128C7E)">LR</div>
-                <div class="conv-t"><div class="conv-n">Luis R.</div><div class="conv-p">¿Cuánto cuesta la evalua…</div></div>
-                <div class="conv-r"><span class="conv-h">12m</span><span class="unread">2</span></div>
-              </div>
-              <div class="conv">
-                <div class="av" style="background:linear-gradient(140deg,#F59E0B,#EF4444)">AC</div>
-                <div class="conv-t"><div class="conv-n">Ana C.</div><div class="conv-p">Gracias, ahí estaremos</div></div>
-                <div class="conv-r"><span class="conv-h">1h</span></div>
-              </div>
-              <div class="conv">
-                <div class="av" style="background:linear-gradient(140deg,#38BDF8,#6366F1)">JP</div>
-                <div class="conv-t"><div class="conv-n">Jorge P.</div><div class="conv-p">Mi bebé tiene 6 meses</div></div>
-                <div class="conv-r"><span class="conv-h">2h</span><span class="unread">1</span></div>
-              </div>
-            </div>
-
-            <!-- Columna 2: chat activo -->
-            <div class="crm-chat">
-              <div class="crm-chat-h">
-                <div class="who">
-                  <div class="av" style="background:linear-gradient(140deg,#7C5CFF,#38BDF8)">MG</div>
-                  <div>
-                    <div class="conv-n">María G.</div>
-                    <div class="conv-p">WhatsApp · +593 99 ••• ••42</div>
-                  </div>
-                </div>
-                <span class="chip ok">Resuelto</span>
-              </div>
-              <div class="crm-chat-b">
-                <div class="cm in"><span class="who-l">María</span>Hola, quisiera información sobre una consulta para mi bebé</div>
-                <div class="cm out"><span class="who-l">Bot IA</span>¡Hola! Soy el asistente virtual de CraniumFit 🧠 ¿Qué edad tiene tu bebé?</div>
-                <div class="cm in"><span class="who-l">María</span>4 meses, el pediatra nos recomendó una evaluación</div>
-                <div class="cm out"><span class="who-l">Bot IA</span>¡Listo! ✅ Cita confirmada: Viernes 3:00 PM</div>
-              </div>
-              <div class="crm-chat-f"><div>Responder como agente…</div></div>
-            </div>
-
-            <!-- Columna 3: ficha del contacto -->
-            <div class="crm-side">
-              <div class="side-top">
-                <div class="side-av">MG</div>
-                <div class="side-n">María G.</div>
-                <div class="side-p">+593 99 ••• ••42</div>
-                <div class="chips">
-                  <span class="chip ok">Calificado</span>
-                  <span class="chip cal">Cita agendada</span>
-                </div>
-              </div>
-              <div class="side-label">Datos del lead</div>
-              <div class="attrs">
-                <div class="attr"><span>Canal</span><b>WhatsApp</b></div>
-                <div class="attr"><span>Edad del bebé</span><b>4 meses</b></div>
-                <div class="attr"><span>Derivado por</span><b>Pediatra</b></div>
-                <div class="attr"><span>Cita</span><b>Vie · 3:00 PM</b></div>
-                <div class="attr"><span>Atendido por</span><b>Bot IA</b></div>
-                <div class="attr"><span>Tiempo de respuesta</span><b>4 s</b></div>
-              </div>
-            </div>
-
-          </div>
+        <div class="shot">
+          <img src="assets/crm-embudo.webp" alt="Embudo del CRM en CraniumFit: 89 nuevos, 74 en conversación y 23 que vieron horarios" loading="lazy" width="1503" height="293">
         </div>
-
-        <p class="blk-note">
-          El bot conversa por WhatsApp y cada lead se organiza automáticamente en este CRM:
-          historial completo, estado del embudo y datos de contacto — todo en un solo lugar.
-        </p>
-
-        <!-- EDITAR: URL del CRM si cambia -->
-        <p style="margin-top:18px">
-          <a class="btn btn-ghost btn-sm" href="https://chatwoot.dreamcode.space" target="_blank" rel="noopener">
-            Ver CRM en vivo <span class="arr">→</span>
-          </a>
-        </p>
+        <ul class="crm-list">
+          <li><span>01</span>Embudo y tasa de reserva (total y solo del bot)</li>
+          <li><span>02</span>Leads en lista o pipeline</li>
+          <li><span>03</span>Cola de rescate: vio horarios y no reservó</li>
+          <li><span>04</span>Tareas y citas del equipo</li>
+          <li><span>05</span>Roles por clínica (multi-negocio)</li>
+          <li><span>06</span>Claves de integración para el bot</li>
+        </ul>
+        <p class="note">Capturas reales de CraniumFit, sin datos de pacientes.</p>
+        <p style="margin-top:20px"><a class="ul" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener">Ver CRM en vivo ↗</a></p>
       </div>
-
     </div>
   </div>
 </section>
 
 <!-- ==========================================================
-     3.5 · APPS MÓVILES
+     4 · APP MÓVIL
      EDITAR: datos de la app (nombre, descargas, rating, link a la tienda)
      ========================================================== -->
 <section id="apps">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Apps móviles</span>
-      <h2>Por aquí empecé: publicando apps</h2>
-      <p>Producto propio en Google Play, monetizado con anuncios y compras in-app. Sigue actualizándose.</p>
+    <div class="sec-h reveal">
+      <h2>Por aquí empecé: publicando apps.</h2>
+      <span class="mono">Producto propio · Google Play</span>
     </div>
 
     <div class="app reveal">
@@ -667,27 +490,21 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
         <div class="app-head">
           <img class="app-icon" src="assets/app-icon.webp" alt="Icono de Computer Basic Course" loading="lazy">
           <div>
-            <div class="app-title">Computer Basic Course</div>
-            <div class="app-dev">DreamCode® · Educación · Google Play</div>
+            <h3>Computer Basic Course</h3>
+            <span class="mono">DreamCode® · Educación · Flutter</span>
           </div>
         </div>
-
-        <p class="app-p">
+        <p>
           Curso de computación desde cero: fundamentos, sistemas operativos, programación,
-          bases de datos, seguridad e IA. Contenido propio, monetización con AdMob y compras in-app.
+          bases de datos, seguridad e IA. Hecha 100% en Flutter, con contenido propio, monetización con AdMob y compras in-app.
         </p>
-
-        <div class="app-kpis">
-          <div class="kpi"><div class="kpi-n g">100K+</div><div class="kpi-l">Descargas</div></div>
-          <div class="kpi"><div class="kpi-n">5.0 ★</div><div class="kpi-l">191 reseñas</div></div>
-          <div class="kpi"><div class="kpi-n">7+ años</div><div class="kpi-l">En la tienda</div></div>
+        <div class="kpis">
+          <div><strong>100K<span>+</span></strong><span class="mono">descargas</span></div>
+          <div><strong>5.0<span>★</span></strong><span class="mono">191 reseñas</span></div>
+          <div><strong>7<span>+</span></strong><span class="mono">años en la tienda</span></div>
         </div>
-
-        <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.dreamcode.cursodecomputacion" target="_blank" rel="noopener">
-          Ver en Google Play <span class="arr">→</span>
-        </a>
+        <a class="ul" href="https://play.google.com/store/apps/details?id=com.dreamcode.cursodecomputacion" target="_blank" rel="noopener">Ver en Google Play ↗</a>
       </div>
-
       <div class="app-shots">
         <img src="assets/app-s1.webp" alt="Pantalla de la app" loading="lazy">
         <img src="assets/app-s2.webp" alt="Pantalla de la app" loading="lazy">
@@ -698,131 +515,55 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
 </section>
 
 <!-- ==========================================================
-     4 · STACK TÉCNICO
+     5 · STACK
      ========================================================== -->
 <section id="stack">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Stack técnico</span>
-      <h2>Lo que uso todos los días</h2>
-      <p>Herramientas con las que ya tengo cosas corriendo en producción, no en un curso.</p>
+    <div class="sec-h reveal">
+      <h2>Lo que uso todos los días.</h2>
+      <span class="mono">Todo con algo corriendo en producción</span>
     </div>
-
-    <div class="stack-grid reveal">
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#EA4B71" stroke-width="1.8" stroke-linecap="round">
-          <circle cx="4.5" cy="12" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="19.5" cy="12" r="2.2"/>
-          <path d="M6.6 11l3.3-3.4M6.6 13l3.3 3.4M14.1 7.4l3.3 3.3M14.1 16.6l3.3-3.3"/>
-        </svg>
-        <div><div class="tech-n">n8n</div><div class="tech-d">Orquestación de flujos y agentes</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="1.8" stroke-linejoin="round">
-          <path d="M3.4 20.6l1.3-4.6A8.2 8.2 0 1 1 8 19.3l-4.6 1.3z"/><path d="M8.6 8.4c.3 2.6 4.4 6.7 7 7l1.2-1.7-2.3-1.2-1 1c-1.1-.5-2.5-1.9-3-3l1-1L10.3 7 8.6 8.4z" fill="#25D366" stroke="none"/>
-        </svg>
-        <div><div class="tech-n">WhatsApp API</div><div class="tech-d">Business API oficial (Cloud)</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#1F93FF" stroke-width="1.8" stroke-linejoin="round">
-          <path d="M4 5.5h16v10H9l-5 4v-14z"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">Chatwoot</div><div class="tech-d">CRM de conversaciones</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#3ECF8E" stroke-width="1.8" stroke-linejoin="round">
-          <path d="M13 2.5L4.5 13.2c-.4.5 0 1.3.7 1.3H11v7l8.5-10.7c.4-.5 0-1.3-.7-1.3H13v-7z"/>
-        </svg>
-        <div><div class="tech-n">Supabase</div><div class="tech-d">PostgreSQL, RLS y APIs</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0866FF" stroke-width="1.8">
-          <path d="M2.5 15.5c0-4.5 2-8 4.6-8 2 0 3.2 1.6 4.9 4.6 1.7 3 2.9 4.6 4.9 4.6 2.6 0 4.6-3.5 4.6-8"/>
-          <path d="M2.5 15.5c0 1.7 1 2.8 2.4 2.8 2 0 3.3-1.6 5-4.6" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">Meta Business</div><div class="tech-d">Ads, Pixel y CAPI</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#21759B" stroke-width="1.8" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9.2"/><path d="M4 9h5.5l3 9 2-6-1.6-3H16l3 8" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">WordPress</div><div class="tech-d">Sitios y ecommerce</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#2496ED" stroke-width="1.6" stroke-linejoin="round">
-          <rect x="3" y="11" width="3.2" height="3.2"/><rect x="7" y="11" width="3.2" height="3.2"/><rect x="11" y="11" width="3.2" height="3.2"/><rect x="7" y="7.4" width="3.2" height="3.2"/><rect x="11" y="7.4" width="3.2" height="3.2"/>
-          <path d="M3 14.6c0 3.4 2.4 5.4 6 5.4 5 0 8.4-2.6 9.6-7 1.4.6 2.7.2 3.4-.9-1.2-1-2.8-1-3.9-.3" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">Docker</div><div class="tech-d">Contenedores y despliegue en VPS</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#5FA04E" stroke-width="1.8" stroke-linejoin="round">
-          <path d="M12 2.6l8 4.6v9.6l-8 4.6-8-4.6V7.2l8-4.6z"/><path d="M9.4 14.6c.2.9 1 1.4 2.4 1.4 1.6 0 2.4-.6 2.4-1.6 0-2.2-4.6-.9-4.6-3.4 0-1 .9-1.7 2.3-1.7 1.3 0 2.1.5 2.3 1.4" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">Node.js</div><div class="tech-d">Backends y scripts</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#61DAFB" stroke-width="1.5">
-          <circle cx="12" cy="12" r="1.9" fill="#61DAFB" stroke="none"/>
-          <ellipse cx="12" cy="12" rx="9.4" ry="3.7"/>
-          <ellipse cx="12" cy="12" rx="9.4" ry="3.7" transform="rotate(60 12 12)"/>
-          <ellipse cx="12" cy="12" rx="9.4" ry="3.7" transform="rotate(120 12 12)"/>
-        </svg>
-        <div><div class="tech-n">React</div><div class="tech-d">Interfaces y dashboards</div></div>
-      </div>
-
-      <div class="tech">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linejoin="round">
-          <path d="M6.5 18.5a4 4 0 0 1-.5-8 5.5 5.5 0 0 1 10.6-1.4A3.8 3.8 0 0 1 18 18.5H6.5z"/>
-          <path d="M12 11v5M9.8 13.4L12 11l2.2 2.4" stroke-linecap="round"/>
-        </svg>
-        <div><div class="tech-n">VPS &amp; Coolify</div><div class="tech-d">Deploy, DNS y soporte TI</div></div>
-      </div>
-
+    <div class="stack reveal">
+      <div><b>TypeScript</b><span>El CRM de GrowthLab AI, de punta a punta</span></div>
+      <div><b>APIs de IA</b><span>Anthropic (Claude) y OpenAI</span></div>
+      <div><b>n8n</b><span>Orquestación de flujos y agentes</span></div>
+      <div><b>WhatsApp Business API</b><span>API oficial (Cloud)</span></div>
+      <div><b>Chatwoot</b><span>Bandeja de conversaciones</span></div>
+      <div><b>Supabase</b><span>PostgreSQL, RLS y APIs</span></div>
+      <div><b>Meta Business</b><span>Ads, Pixel y CAPI</span></div>
+      <div><b>WordPress</b><span>Sitios y ecommerce</span></div>
+      <div><b>Docker</b><span>Contenedores y despliegue en VPS</span></div>
+      <div><b>Node.js</b><span>Backends y scripts</span></div>
+      <div><b>React</b><span>Interfaces y dashboards</span></div>
+      <div><b>Flutter</b><span>Computer Basic Course, en Google Play</span></div>
+      <div><b>VPS &amp; Coolify</b><span>Deploy, DNS y soporte TI</span></div>
+    </div>
+    <!-- EDITAR: mover arriba cuando haya algo de esto en producción -->
+    <p class="mono reveal" style="margin:40px 0 0">Aprendiendo ahora</p>
+    <div class="stack reveal" style="margin-top:14px">
+      <div><b>Python · LangChain · LangGraph</b><span>Agentes de IA; los primeros ya conectados a la API de Anthropic</span></div>
+      <div><b>React Native</b><span>App móvil de un CRM automotriz, en desarrollo</span></div>
     </div>
   </div>
 </section>
 
 <!-- ==========================================================
-     5 · FOOTER / CONTACTO
+     6 · CONTACTO
      ========================================================== -->
 <footer id="contacto">
   <div class="wrap">
-    <div class="foot">
-      <div class="reveal">
-        <span class="eyebrow">Contacto</span>
-        <h2 style="margin-top:12px">Hablemos</h2>
-        <p>Si algo de esto te sirve para tu equipo, escríbeme y lo vemos.</p>
-      </div>
-
-      <!-- EDITAR: tus datos de contacto reales -->
-      <div class="links reveal">
-        <a class="link" href="mailto:fo.recalde@gmail.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>
-          fo.recalde@gmail.com
-        </a>
-        <a class="link" href="https://www.linkedin.com/in/omar-recalde/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg>
-          LinkedIn
-        </a>
-        <a class="link" href="https://github.com/forecalde-eng" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.07-.6.07-.6 1 .07 1.5 1.05 1.5 1.05.9 1.55 2.35 1.1 2.9.85.1-.66.35-1.1.63-1.36-2.2-.26-4.55-1.14-4.55-5.05 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.33 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.92-2.35 4.79-4.6 5.04.36.32.68.94.68 1.9v2.8c0 .3.18.64.7.53A10.2 10.2 0 0 0 22 12.2C22 6.6 17.5 2 12 2z"/></svg>
-          GitHub
-        </a>
-      </div>
+    <h2 class="reveal">Hablemos<em>.</em></h2>
+    <p class="reveal">Si algo de esto le sirve a tu equipo o a tu negocio, escríbeme y lo vemos.</p>
+    <!-- EDITAR: tus datos de contacto reales -->
+    <div class="links reveal">
+      <a class="ul wa" href="https://wa.me/593979027033" target="_blank" rel="noopener">WhatsApp ↗</a>
+      <a class="ul" href="mailto:fo.recalde@gmail.com">fo.recalde@gmail.com</a>
+      <a class="ul" href="https://www.linkedin.com/in/omar-recalde/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="ul" href="https://github.com/forecalde-eng" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
-
     <div class="copy">
-      <!-- EDITAR: tu nombre -->
-      © <span id="yr"></span> Fausto Recalde · Hecho a mano, sin build step. Desplegado en VPS propio con Docker.
+      <span class="mono">© <span id="yr"></span> Fausto Recalde</span>
+      <span class="mono">Hecho a mano, sin build step · VPS propio con Docker</span>
     </div>
   </div>
 </footer>
@@ -843,16 +584,6 @@ footer{border-top:1px solid var(--line-soft);padding:56px 0 44px;background:var(
     });
   }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
   els.forEach(function(e){ io.observe(e); });
-})();
-
-/* ============================================================
-   2 · Borde del nav al hacer scroll
-   ============================================================ */
-(function(){
-  var nav = document.getElementById('nav');
-  var onScroll = function(){ nav.classList.toggle('stuck', window.scrollY > 8); };
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
 })();
 
 /* ============================================================
