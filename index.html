@@ -94,6 +94,14 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 .nav-links a{text-decoration:none;transition:color .2s}
 .nav-links a:hover{color:var(--text)}
 @media(min-width:820px){.nav-links{display:flex}}
+.nav-right{display:flex;align-items:center;gap:28px}
+.lang{display:flex;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.lang button{
+  font:500 .72rem/1 var(--mono);letter-spacing:.08em;color:var(--text-3);background:none;border:0;
+  padding:7px 11px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s;
+}
+.lang button[aria-pressed="true"]{background:var(--cyan);color:#04161B}
+.lang button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 
 /* ============================================================
    HERO
@@ -246,7 +254,9 @@ dd{margin:0;font-size:.88rem;color:var(--text-2)}
    ============================================================ */
 .stack{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
 @media(min-width:700px){.stack{grid-template-columns:1fr 1fr;column-gap:40px}}
-.stack div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.stack div{display:grid;grid-template-columns:auto auto 1fr;align-items:center;column-gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ico{display:flex;gap:6px}
+.ico svg{width:20px;height:20px;flex:none}
 .stack b{font-weight:500}
 .stack span{color:var(--text-3);font-size:.9rem;text-align:right}
 
@@ -282,12 +292,18 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 <nav class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#">Fausto Recalde<i>.</i></a>
+    <div class="nav-right">
     <div class="nav-links">
-      <a href="#trabajo">Trabajo</a>
-      <a href="#sistemas">Sistemas de IA</a>
+      <a href="#trabajo" data-en="Work">Trabajo</a>
+      <a href="#sistemas" data-en="AI systems">Sistemas de IA</a>
       <a href="#apps">Apps</a>
       <a href="#stack">Stack</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#contacto" data-en="Contact">Contacto</a>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es" aria-pressed="true">ES</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
     </div>
   </div>
 </nav>
@@ -298,33 +314,33 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 <div class="wrap">
 <header class="hero">
   <div>
-    <span class="mono">Full-stack · Automatización con IA · Quito · Remoto o híbrido (en Quito)</span>
-    <h1>Construyo sitios que venden y agentes que <em>atienden, califican y agendan</em> solos.</h1>
-    <p class="lead">
+    <span class="mono" data-en="Full-stack · AI automation · Quito, Ecuador · Remote or hybrid (in Quito)">Full-stack · Automatización con IA · Quito · Remoto o híbrido (en Quito)</span>
+    <h1 data-en="I build websites that sell and agents that &lt;em&gt;answer, qualify and book&lt;/em&gt; on their own.">Construyo sitios que venden y agentes que <em>atienden, califican y agendan</em> solos.</h1>
+    <p class="lead" data-en="I started out publishing apps over 7 years ago. Today I build websites for clinics and businesses, and the AI systems that answer their WhatsApp. Everything you see here is live in production.">
       Empecé publicando apps hace más de 7 años. Hoy hago webs para clínicas y negocios,
       y los sistemas de IA que contestan su WhatsApp. Todo lo que ves aquí está en producción.
     </p>
     <div class="cta">
-      <a class="btn" href="#trabajo">Ver el trabajo</a>
-      <a class="ul wa" href="https://wa.me/593979027033" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+      <a class="btn" href="#trabajo" data-en="See the work">Ver el trabajo</a>
+      <a class="ul wa" href="https://wa.me/593979027033" target="_blank" rel="noopener" data-en="Message me on WhatsApp">Escríbeme por WhatsApp</a>
     </div>
   </div>
 
   <!-- EDITAR: lo que está en producción ahora mismo -->
   <aside class="log">
-    <h2 class="mono">En producción ahora</h2>
-    <a class="row" href="#sistemas"><i class="dot"></i><div><b>Bot de WhatsApp · CraniumFit</b><small>Atiende, califica y agenda 24/7</small></div><span class="mono">238 / mes</span></a>
-    <a class="row" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener"><i class="dot"></i><div><b>CRM GrowthLab AI</b><small>Embudo, leads y cola de rescate</small></div><span class="mono">multi-clínica</span></a>
-    <a class="row" href="https://drjairogallardo.com/" target="_blank" rel="noopener"><i class="dot"></i><div><b>drjairogallardo.com</b><small>Cirugía de rodilla, Quito</small></div><span class="mono">en vivo</span></a>
-    <a class="row" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener"><i class="dot wip"></i><div><b>drastefanylopez.com</b><small>Otorrinolaringología, Quito</small></div><span class="mono">en revisión</span></a>
+    <h2 class="mono" data-en="Live in production">En producción ahora</h2>
+    <a class="row" href="#sistemas"><i class="dot"></i><div><b data-en="WhatsApp bot · CraniumFit">Bot de WhatsApp · CraniumFit</b><small data-en="Answers, qualifies and books 24/7">Atiende, califica y agenda 24/7</small></div><span class="mono" data-en="238 / month">238 / mes</span></a>
+    <a class="row" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener"><i class="dot"></i><div><b>CRM GrowthLab AI</b><small data-en="Funnel, leads and recovery queue">Embudo, leads y cola de rescate</small></div><span class="mono" data-en="multi-clinic">multi-clínica</span></a>
+    <a class="row" href="https://drjairogallardo.com/" target="_blank" rel="noopener"><i class="dot"></i><div><b>drjairogallardo.com</b><small data-en="Knee surgery, Quito">Cirugía de rodilla, Quito</small></div><span class="mono" data-en="live">en vivo</span></a>
+    <a class="row" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener"><i class="dot wip"></i><div><b>drastefanylopez.com</b><small data-en="ENT, Quito">Otorrinolaringología, Quito</small></div><span class="mono" data-en="in review">en revisión</span></a>
     <a class="row" href="#apps"><i class="dot"></i><div><b>Computer Basic Course</b><small>Google Play · AdMob</small></div><span class="mono">100K+</span></a>
   </aside>
 </header>
 
 <div class="ledger">
-  <div><strong>7<span>+</span></strong><span class="mono">años publicando apps</span></div>
-  <div><strong><span>$</span>70K<span>+</span></strong><span class="mono">generados con apps</span></div>
-  <div><strong>24<span>/</span>7</strong><span class="mono">agentes atendiendo clientes</span></div>
+  <div><strong>7<span>+</span></strong><span class="mono" data-en="years publishing apps">años publicando apps</span></div>
+  <div><strong><span>$</span>70K<span>+</span></strong><span class="mono" data-en="earned from apps">generados con apps</span></div>
+  <div><strong>24<span>/</span>7</strong><span class="mono" data-en="agents serving customers">agentes atendiendo clientes</span></div>
 </div>
 </div>
 
@@ -334,20 +350,20 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 <section id="trabajo">
   <div class="wrap">
     <div class="sec-h reveal">
-      <h2>Trabajo reciente, en vivo.</h2>
-      <span class="mono">05 proyectos · ábrelos</span>
+      <h2 data-en="Recent work, live.">Trabajo reciente, en vivo.</h2>
+      <span class="mono" data-en="05 projects · open them">05 proyectos · ábrelos</span>
     </div>
 
     <article class="case reveal">
       <span class="n">01</span>
       <div>
         <h3>Dr. Jairo Gallardo</h3>
-        <p>Sitio para un traumatólogo especialista en rodilla: procedimientos, seguros por reembolso y agenda de valoración por WhatsApp.</p>
-        <dl><dt>Cliente</dt><dd>Consultorio privado, Quito</dd><dt>Stack</dt><dd>Web a medida · SEO local · WhatsApp</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <p data-en="Website for an orthopedic surgeon specializing in knees: procedures, reimbursement insurance and consultation booking via WhatsApp.">Sitio para un traumatólogo especialista en rodilla: procedimientos, seguros por reembolso y agenda de valoración por WhatsApp.</p>
+        <dl><dt data-en="Client">Cliente</dt><dd data-en="Private practice, Quito">Consultorio privado, Quito</dd><dt>Stack</dt><dd data-en="Custom website · Local SEO · WhatsApp">Web a medida · SEO local · WhatsApp</dd><dt data-en="Status">Estado</dt><dd><span class="st" data-en="● Live">● En producción</span></dd></dl>
         <a class="go ul" href="https://drjairogallardo.com/" target="_blank" rel="noopener">drjairogallardo.com ↗</a>
       </div>
       <figure><a href="https://drjairogallardo.com/" target="_blank" rel="noopener" tabindex="-1">
-        <img src="assets/gallardo.jpg" alt="Portada del sitio del Dr. Jairo Gallardo" loading="lazy" width="1200" height="750">
+        <img src="assets/gallardo.jpg" alt="Portada del sitio del Dr. Jairo Gallardo" data-en-alt="Homepage of Dr. Jairo Gallardo’s website" loading="lazy" width="1200" height="750">
         <figcaption class="mono">drjairogallardo.com</figcaption></a></figure>
     </article>
 
@@ -355,13 +371,13 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
     <article class="case reveal">
       <span class="n">02</span>
       <div>
-        <h3>Dra. Stefany López</h3>
-        <p>Rinología y rinoplastia ultrasónica en el Hospital de los Valles. Modo oscuro y agenda de valoración.</p>
-        <dl><dt>Cliente</dt><dd>Otorrinolaringóloga, Quito</dd><dt>Stack</dt><dd>Web a medida · Modo oscuro · Agenda</dd><dt>Estado</dt><dd><span class="st wip">● En revisión final</span></dd></dl>
-        <a class="go ul" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener">Ver preview ↗</a>
+        <h3 data-en="Dr. Stefany López">Dra. Stefany López</h3>
+        <p data-en="Rhinology and ultrasonic rhinoplasty at Hospital de los Valles. Dark mode and consultation booking.">Rinología y rinoplastia ultrasónica en el Hospital de los Valles. Modo oscuro y agenda de valoración.</p>
+        <dl><dt data-en="Client">Cliente</dt><dd data-en="ENT surgeon, Quito">Otorrinolaringóloga, Quito</dd><dt>Stack</dt><dd data-en="Custom website · Dark mode · Booking">Web a medida · Modo oscuro · Agenda</dd><dt data-en="Status">Estado</dt><dd><span class="st wip" data-en="● In final client review">● En revisión final</span></dd></dl>
+        <a class="go ul" href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener" data-en="View preview ↗">Ver preview ↗</a>
       </div>
       <figure><a href="https://preview.drastefanylopez.com/" target="_blank" rel="noopener" tabindex="-1">
-        <img src="assets/stefany.jpg" alt="Portada del sitio de la Dra. Stefany López" loading="lazy" width="1200" height="750">
+        <img src="assets/stefany.jpg" alt="Portada del sitio de la Dra. Stefany López" data-en-alt="Homepage of Dr. Stefany López’s website" loading="lazy" width="1200" height="750">
         <figcaption class="mono">preview.drastefanylopez.com</figcaption></a></figure>
     </article>
 
@@ -369,12 +385,12 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
       <span class="n">03</span>
       <div>
         <h3>Christopher Anthony Salon</h3>
-        <p>Salón de belleza en Schaumburg, Illinois. Sitio de marca con reserva de citas online y presencia local optimizada.</p>
-        <dl><dt>Cliente</dt><dd>Salón de belleza, Illinois (EE. UU.)</dd><dt>Stack</dt><dd>WordPress · Booking · SEO local</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <p data-en="Beauty salon in Schaumburg, Illinois. Brand website with online booking and an optimized local presence.">Salón de belleza en Schaumburg, Illinois. Sitio de marca con reserva de citas online y presencia local optimizada.</p>
+        <dl><dt data-en="Client">Cliente</dt><dd data-en="Beauty salon, Illinois (US)">Salón de belleza, Illinois (EE. UU.)</dd><dt>Stack</dt><dd>WordPress · Booking · SEO local</dd><dt data-en="Status">Estado</dt><dd><span class="st" data-en="● Live">● En producción</span></dd></dl>
         <a class="go ul" href="https://www.christopheranthonysalon.com/" target="_blank" rel="noopener">christopheranthonysalon.com ↗</a>
       </div>
       <figure><a href="https://www.christopheranthonysalon.com/" target="_blank" rel="noopener" tabindex="-1">
-        <img src="assets/salon.jpg" alt="Portada del sitio de Christopher Anthony Salon" loading="lazy" width="1200" height="750">
+        <img src="assets/salon.jpg" alt="Portada del sitio de Christopher Anthony Salon" data-en-alt="Homepage of the Christopher Anthony Salon website" loading="lazy" width="1200" height="750">
         <figcaption class="mono">christopheranthonysalon.com</figcaption></a></figure>
     </article>
 
@@ -382,12 +398,12 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
       <span class="n">04</span>
       <div>
         <h3>Valdez Restaurant Supplies</h3>
-        <p>Distribuidor de equipamiento para restaurantes en Chicago, activo desde 1990. Catálogo de producto y captación de presupuestos.</p>
-        <dl><dt>Cliente</dt><dd>Distribuidor, Chicago (EE. UU.)</dd><dt>Stack</dt><dd>WordPress · Catálogo · Lead gen</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <p data-en="Restaurant equipment distributor in Chicago, in business since 1990. Product catalog and quote requests.">Distribuidor de equipamiento para restaurantes en Chicago, activo desde 1990. Catálogo de producto y captación de presupuestos.</p>
+        <dl><dt data-en="Client">Cliente</dt><dd data-en="Distributor, Chicago (US)">Distribuidor, Chicago (EE. UU.)</dd><dt>Stack</dt><dd data-en="WordPress · Catalog · Lead gen">WordPress · Catálogo · Lead gen</dd><dt data-en="Status">Estado</dt><dd><span class="st" data-en="● Live">● En producción</span></dd></dl>
         <a class="go ul" href="https://valdezrestaurantsupplies.com/" target="_blank" rel="noopener">valdezrestaurantsupplies.com ↗</a>
       </div>
       <figure><a href="https://valdezrestaurantsupplies.com/" target="_blank" rel="noopener" tabindex="-1">
-        <img src="assets/valdez.jpg" alt="Portada del sitio de Valdez Restaurant &amp; Bar Supplies" loading="lazy" width="1200" height="750">
+        <img src="assets/valdez.jpg" alt="Portada del sitio de Valdez Restaurant &amp; Bar Supplies" data-en-alt="Homepage of the Valdez Restaurant &amp; Bar Supplies website" loading="lazy" width="1200" height="750">
         <figcaption class="mono">valdezrestaurantsupplies.com</figcaption></a></figure>
     </article>
 
@@ -395,12 +411,12 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
       <span class="n">05</span>
       <div>
         <h3>MH Marine Detailing</h3>
-        <p>Detailing náutico premium. Sitio de servicios con reserva, galería de trabajos y chat de captación integrado.</p>
-        <dl><dt>Cliente</dt><dd>Detailing náutico (EE. UU.)</dd><dt>Stack</dt><dd>Web · Reservas · Chat</dd><dt>Estado</dt><dd><span class="st">● En producción</span></dd></dl>
+        <p data-en="Premium marine detailing. Services website with booking, a project gallery and a built-in lead capture chat.">Detailing náutico premium. Sitio de servicios con reserva, galería de trabajos y chat de captación integrado.</p>
+        <dl><dt data-en="Client">Cliente</dt><dd data-en="Marine detailing (US)">Detailing náutico (EE. UU.)</dd><dt>Stack</dt><dd data-en="Web · Booking · Chat">Web · Reservas · Chat</dd><dt data-en="Status">Estado</dt><dd><span class="st" data-en="● Live">● En producción</span></dd></dl>
         <a class="go ul" href="https://www.mhmarinedetailing.com/" target="_blank" rel="noopener">mhmarinedetailing.com ↗</a>
       </div>
       <figure><a href="https://www.mhmarinedetailing.com/" target="_blank" rel="noopener" tabindex="-1">
-        <img src="assets/mhmarine.jpg" alt="Portada del sitio de Magic Hands Marine Detailing" loading="lazy" width="1200" height="750">
+        <img src="assets/mhmarine.jpg" alt="Portada del sitio de Magic Hands Marine Detailing" data-en-alt="Homepage of the Magic Hands Marine Detailing website" loading="lazy" width="1200" height="750">
         <figcaption class="mono">mhmarinedetailing.com</figcaption></a></figure>
     </article>
   </div>
@@ -414,19 +430,19 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
     <div class="sec-h reveal">
       <div>
         <div class="by"><img src="assets/growthlab-logo.svg" alt="GrowthLab AI" width="108" height="30"></div>
-        <h2 style="margin-top:22px">Sistemas de IA en producción.</h2>
-        <p>
+        <h2 style="margin-top:22px" data-en="AI systems in production.">Sistemas de IA en producción.</h2>
+        <p data-en="CraniumFit, a pediatric neurology clinic. The bot talks with patients on WhatsApp, pre-qualifies them and books the appointment. Every lead lands, organized, in a CRM I built from scratch.">
           CraniumFit, clínica de neurología infantil. El bot conversa por WhatsApp, pre-califica al paciente
           y agenda la cita. Cada lead cae ordenado en un CRM que construí desde cero.
         </p>
       </div>
-      <span class="mono"><span class="live">●</span> Cliente real · 24/7</span>
+      <span class="mono" data-en="&lt;span class=&quot;live&quot;&gt;●&lt;/span&gt; Real client · 24/7"><span class="live">●</span> Cliente real · 24/7</span>
     </div>
 
     <div class="duo">
       <!-- ---------- A · bot de WhatsApp ---------- -->
       <div class="reveal">
-        <div class="blk-h"><span class="mono">A</span><h3>El bot, por WhatsApp</h3></div>
+        <div class="blk-h"><span class="mono">A</span><h3 data-en="The bot, on WhatsApp">El bot, por WhatsApp</h3></div>
         <div class="phone" id="phone">
           <div class="wa-head">
             <div class="wa-av">🧠</div>
@@ -443,7 +459,7 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
             </div>
           </div>
         </div>
-        <p class="note">
+        <p class="note" data-en="n8n orchestrates the flow over the WhatsApp Business API. The bot understands context, asks the triage questions, checks the real calendar and confirms. No human in between. (The demo chat is in Spanish, like the real one.)">
           n8n orquesta el flujo contra la WhatsApp Business API. El bot entiende el contexto,
           hace las preguntas de triaje, consulta la agenda real y confirma. Sin humano en medio.
         </p>
@@ -452,23 +468,23 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
       <!-- ---------- B · CRM propio ---------- -->
       <!-- Capturas reales recortadas: nunca mostrar nombres, teléfonos ni correos de pacientes -->
       <div class="reveal">
-        <div class="blk-h"><span class="mono">B</span><h3>El CRM, hecho a medida</h3></div>
+        <div class="blk-h"><span class="mono">B</span><h3 data-en="The CRM, custom-built">El CRM, hecho a medida</h3></div>
         <div class="shot">
-          <img src="assets/crm-inicio.webp" alt="Panel de inicio del CRM en CraniumFit: 238 personas este mes y en qué etapa está cada una" loading="lazy" width="1540" height="520">
+          <img src="assets/crm-inicio.webp" alt="Panel de inicio del CRM en CraniumFit: 238 personas este mes y en qué etapa está cada una" data-en-alt="CRM home dashboard at CraniumFit: 238 people this month and the stage each one is in" loading="lazy" width="1540" height="520">
         </div>
         <div class="shot">
-          <img src="assets/crm-embudo.webp" alt="Embudo del CRM en CraniumFit: 89 nuevos, 74 en conversación y 23 que vieron horarios" loading="lazy" width="1503" height="293">
+          <img src="assets/crm-embudo.webp" alt="Embudo del CRM en CraniumFit: 89 nuevos, 74 en conversación y 23 que vieron horarios" data-en-alt="CRM funnel at CraniumFit: 89 new, 74 in conversation and 23 who saw available times" loading="lazy" width="1503" height="293">
         </div>
         <ul class="crm-list">
-          <li><span>01</span>Embudo y tasa de reserva (total y solo del bot)</li>
-          <li><span>02</span>Leads en lista o pipeline</li>
-          <li><span>03</span>Cola de rescate: vio horarios y no reservó</li>
-          <li><span>04</span>Tareas y citas del equipo</li>
-          <li><span>05</span>Roles por clínica (multi-negocio)</li>
-          <li><span>06</span>Claves de integración para el bot</li>
+          <li data-en="&lt;span&gt;01&lt;/span&gt;Funnel and booking rate (overall and bot-only)"><span>01</span>Embudo y tasa de reserva (total y solo del bot)</li>
+          <li data-en="&lt;span&gt;02&lt;/span&gt;Leads as a list or pipeline"><span>02</span>Leads en lista o pipeline</li>
+          <li data-en="&lt;span&gt;03&lt;/span&gt;Recovery queue: saw available times but didn’t book"><span>03</span>Cola de rescate: vio horarios y no reservó</li>
+          <li data-en="&lt;span&gt;04&lt;/span&gt;Team tasks and appointments"><span>04</span>Tareas y citas del equipo</li>
+          <li data-en="&lt;span&gt;05&lt;/span&gt;Per-clinic roles (multi-business)"><span>05</span>Roles por clínica (multi-negocio)</li>
+          <li data-en="&lt;span&gt;06&lt;/span&gt;Integration keys for the bot"><span>06</span>Claves de integración para el bot</li>
         </ul>
-        <p class="note">Capturas reales de CraniumFit, sin datos de pacientes.</p>
-        <p style="margin-top:20px"><a class="ul" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener">Ver CRM en vivo ↗</a></p>
+        <p class="note" data-en="Real CraniumFit screenshots, no patient data.">Capturas reales de CraniumFit, sin datos de pacientes.</p>
+        <p style="margin-top:20px"><a class="ul" href="https://crm.growthlab-ai.space" target="_blank" rel="noopener" data-en="See the live CRM ↗">Ver CRM en vivo ↗</a></p>
       </div>
     </div>
   </div>
@@ -481,34 +497,34 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 <section id="apps">
   <div class="wrap">
     <div class="sec-h reveal">
-      <h2>Por aquí empecé: publicando apps.</h2>
-      <span class="mono">Producto propio · Google Play</span>
+      <h2 data-en="Where I started: publishing apps.">Por aquí empecé: publicando apps.</h2>
+      <span class="mono" data-en="My own product · Google Play">Producto propio · Google Play</span>
     </div>
 
     <div class="app reveal">
       <div>
         <div class="app-head">
-          <img class="app-icon" src="assets/app-icon.webp" alt="Icono de Computer Basic Course" loading="lazy">
+          <img class="app-icon" src="assets/app-icon.webp" alt="Icono de Computer Basic Course" data-en-alt="Computer Basic Course icon" loading="lazy">
           <div>
             <h3>Computer Basic Course</h3>
-            <span class="mono">DreamCode® · Educación · Flutter</span>
+            <span class="mono" data-en="DreamCode® · Education · Flutter">DreamCode® · Educación · Flutter</span>
           </div>
         </div>
-        <p>
+        <p data-en="A computer course from scratch: fundamentals, operating systems, programming, databases, security and AI. Built 100% in Flutter, with original content, monetized with AdMob and in-app purchases.">
           Curso de computación desde cero: fundamentos, sistemas operativos, programación,
           bases de datos, seguridad e IA. Hecha 100% en Flutter, con contenido propio, monetización con AdMob y compras in-app.
         </p>
         <div class="kpis">
-          <div><strong>100K<span>+</span></strong><span class="mono">descargas</span></div>
-          <div><strong>5.0<span>★</span></strong><span class="mono">191 reseñas</span></div>
-          <div><strong>7<span>+</span></strong><span class="mono">años en la tienda</span></div>
+          <div><strong>100K<span>+</span></strong><span class="mono" data-en="downloads">descargas</span></div>
+          <div><strong>5.0<span>★</span></strong><span class="mono" data-en="191 reviews">191 reseñas</span></div>
+          <div><strong>7<span>+</span></strong><span class="mono" data-en="years on the store">años en la tienda</span></div>
         </div>
-        <a class="ul" href="https://play.google.com/store/apps/details?id=com.dreamcode.cursodecomputacion" target="_blank" rel="noopener">Ver en Google Play ↗</a>
+        <a class="ul" href="https://play.google.com/store/apps/details?id=com.dreamcode.cursodecomputacion" target="_blank" rel="noopener" data-en="View on Google Play ↗">Ver en Google Play ↗</a>
       </div>
       <div class="app-shots">
-        <img src="assets/app-s1.webp" alt="Pantalla de la app" loading="lazy">
-        <img src="assets/app-s2.webp" alt="Pantalla de la app" loading="lazy">
-        <img src="assets/app-s3.webp" alt="Pantalla de la app" loading="lazy">
+        <img src="assets/app-s1.webp" alt="Pantalla de la app" data-en-alt="App screen" loading="lazy">
+        <img src="assets/app-s2.webp" alt="Pantalla de la app" data-en-alt="App screen" loading="lazy">
+        <img src="assets/app-s3.webp" alt="Pantalla de la app" data-en-alt="App screen" loading="lazy">
       </div>
     </div>
   </div>
@@ -520,29 +536,29 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 <section id="stack">
   <div class="wrap">
     <div class="sec-h reveal">
-      <h2>Lo que uso todos los días.</h2>
-      <span class="mono">Todo con algo corriendo en producción</span>
+      <h2 data-en="What I use every day.">Lo que uso todos los días.</h2>
+      <span class="mono" data-en="Each one running something in production">Todo con algo corriendo en producción</span>
     </div>
     <div class="stack reveal">
-      <div><b>TypeScript</b><span>El CRM de GrowthLab AI, de punta a punta</span></div>
-      <div><b>APIs de IA</b><span>Anthropic (Claude) y OpenAI</span></div>
-      <div><b>n8n</b><span>Orquestación de flujos y agentes</span></div>
-      <div><b>WhatsApp Business API</b><span>API oficial (Cloud)</span></div>
-      <div><b>Chatwoot</b><span>Bandeja de conversaciones</span></div>
-      <div><b>Supabase</b><span>PostgreSQL, RLS y APIs</span></div>
-      <div><b>Meta Business</b><span>Ads, Pixel y CAPI</span></div>
-      <div><b>WordPress</b><span>Sitios y ecommerce</span></div>
-      <div><b>Docker</b><span>Contenedores y despliegue en VPS</span></div>
-      <div><b>Node.js</b><span>Backends y scripts</span></div>
-      <div><b>React</b><span>Interfaces y dashboards</span></div>
-      <div><b>Flutter</b><span>Computer Basic Course, en Google Play</span></div>
-      <div><b>VPS &amp; Coolify</b><span>Deploy, DNS y soporte TI</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#3178C6"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg></i><b>TypeScript</b><span data-en="The GrowthLab AI CRM, end to end">El CRM de GrowthLab AI, de punta a punta</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#F5F4EE"><path d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg><svg viewBox="0 0 24 24" fill="#F5F4EE" fill-rule="evenodd"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"/></svg></i><b data-en="AI APIs">APIs de IA</b><span data-en="Anthropic (Claude) and OpenAI">Anthropic (Claude) y OpenAI</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#FF91AC"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></i><b>n8n</b><span data-en="Workflow and agent orchestration">Orquestación de flujos y agentes</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i><b>WhatsApp Business API</b><span data-en="Official API (Cloud)">API oficial (Cloud)</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1F93FF"><path d="M0 12c0 6.629 5.371 12 12 12s12-5.371 12-12S18.629 0 12 0 0 5.371 0 12m17.008 5.29H11.44a5.57 5.57 0 0 1-5.562-5.567A5.57 5.57 0 0 1 11.44 6.16a5.57 5.57 0 0 1 5.567 5.563Z"/></svg></i><b>Chatwoot</b><span data-en="Conversation inbox">Bandeja de conversaciones</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#3FCF8E"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg></i><b>Supabase</b><span data-en="PostgreSQL, RLS and APIs">PostgreSQL, RLS y APIs</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#0467DF"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></i><b>Meta Business</b><span data-en="Ads, Pixel and CAPI">Ads, Pixel y CAPI</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#21759B"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg></i><b>WordPress</b><span data-en="Websites and ecommerce">Sitios y ecommerce</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#6172FF"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></svg></i><b>Docker</b><span data-en="Containers and VPS deployment">Contenedores y despliegue en VPS</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#5FA04E"><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></svg></i><b>Node.js</b><span data-en="Backends and scripts">Backends y scripts</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#61DAFB"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg></i><b>React</b><span data-en="Interfaces and dashboards">Interfaces y dashboards</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#54C5F8"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg></i><b>Flutter</b><span data-en="Computer Basic Course, on Google Play">Computer Basic Course, en Google Play</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#8B5CF6"><path d="M4.364 4.364V0h17.454v4.364zm0 13.09H0V4.365h4.364zm0 0h17.454v4.364H4.364ZM6.545 6.546v-1.7H22.3V2.182H24v4.363zm0 0v10.4h-1.7v-10.4ZM3.882 17.936v1.7h-1.7v-1.7ZM24 24H6.545v-1.7H22.3v-2.664H24Z"/></svg></i><b>VPS &amp; Coolify</b><span data-en="Deployment, DNS and IT support">Deploy, DNS y soporte TI</span></div>
     </div>
     <!-- EDITAR: mover arriba cuando haya algo de esto en producción -->
-    <p class="mono reveal" style="margin:40px 0 0">Aprendiendo ahora</p>
+    <p class="mono reveal" style="margin:40px 0 0" data-en="Currently learning">Aprendiendo ahora</p>
     <div class="stack reveal" style="margin-top:14px">
-      <div><b>Python · LangChain · LangGraph</b><span>Agentes de IA; los primeros ya conectados a la API de Anthropic</span></div>
-      <div><b>React Native</b><span>App móvil de un CRM automotriz, en desarrollo</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#3776AB"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg><svg viewBox="0 0 24 24" fill="#7FC8FF"><path d="M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27 3.432-3.432a2.284 2.284 0 0 1 3.277 0 2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273 3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432-3.271-3.272-3.433 3.433a2.284 2.284 0 0 1-3.277 0 2.28 2.28 0 0 1 0-3.276L12 12z"/></svg><svg viewBox="0 0 24 24" fill="#7FC8FF"><path d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/></svg></i><b>Python · LangChain · LangGraph</b><span data-en="AI agents; the first ones already connected to the Anthropic API">Agentes de IA; los primeros ya conectados a la API de Anthropic</span></div>
+      <div><i class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#61DAFB"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg></i><b>React Native</b><span data-en="Mobile app for an automotive CRM, in progress">App móvil de un CRM automotriz, en desarrollo</span></div>
     </div>
   </div>
 </section>
@@ -552,8 +568,8 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
      ========================================================== -->
 <footer id="contacto">
   <div class="wrap">
-    <h2 class="reveal">Hablemos<em>.</em></h2>
-    <p class="reveal">Si algo de esto le sirve a tu equipo o a tu negocio, escríbeme y lo vemos.</p>
+    <h2 class="reveal" data-en="Let’s talk&lt;em&gt;.&lt;/em&gt;">Hablemos<em>.</em></h2>
+    <p class="reveal" data-en="If any of this could help your team or your business, get in touch.">Si algo de esto le sirve a tu equipo o a tu negocio, escríbeme y lo vemos.</p>
     <!-- EDITAR: tus datos de contacto reales -->
     <div class="links reveal">
       <a class="ul wa" href="https://wa.me/593979027033" target="_blank" rel="noopener">WhatsApp ↗</a>
@@ -563,7 +579,7 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
     </div>
     <div class="copy">
       <span class="mono">© <span id="yr"></span> Fausto Recalde</span>
-      <span class="mono">Hecho a mano, sin build step · VPS propio con Docker</span>
+      <span class="mono" data-en="Handmade, no build step · Self-hosted on a VPS with Docker">Hecho a mano, sin build step · VPS propio con Docker</span>
     </div>
   </div>
 </footer>
@@ -687,7 +703,51 @@ footer p{color:var(--text-3);margin-top:20px;max-width:44ch}
 })();
 
 /* ============================================================
-   4 · Año del footer
+   4 · Español / inglés
+   ------------------------------------------------------------
+   El español está en el HTML; el inglés en data-en (texto) y
+   data-en-alt (imágenes). EDITAR: si cambias un texto, cambia
+   también su data-en. Link directo en inglés: /?lang=en
+   ============================================================ */
+(function(){
+  var META = {
+    es:{title:document.title, desc:document.querySelector('meta[name=description]').content},
+    en:{title:'Fausto Recalde — Full-Stack & AI Automation',
+        desc:'Full-stack developer and AI automation specialist. Websites, WhatsApp bots and a custom CRM in production with real clients.'}
+  };
+  var buttons = document.querySelectorAll('.lang button');
+
+  function setLang(l){
+    document.documentElement.lang = l;
+    document.title = META[l].title;
+    document.querySelector('meta[name=description]').content = META[l].desc;
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      if(el.dataset.es === undefined) el.dataset.es = el.innerHTML;
+      el.innerHTML = l === 'en' ? el.dataset.en : el.dataset.es;
+    });
+    document.querySelectorAll('[data-en-alt]').forEach(function(el){
+      if(el.dataset.esAlt === undefined) el.dataset.esAlt = el.alt;
+      el.alt = l === 'en' ? el.dataset.enAlt : el.dataset.esAlt;
+    });
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.l === l)); });
+    try{ localStorage.setItem('lang', l); }catch(e){}
+  }
+
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){
+      setLang(b.dataset.l);
+      try{ var u = new URL(location.href); u.searchParams.set('lang', b.dataset.l); history.replaceState(null, '', u); }catch(e){}
+    });
+  });
+
+  var q = new URLSearchParams(location.search).get('lang'), saved = null;
+  try{ saved = localStorage.getItem('lang'); }catch(e){}
+  var start = q === 'en' || q === 'es' ? q : saved;
+  if(start === 'en') setLang('en');
+})();
+
+/* ============================================================
+   5 · Año del footer
    ============================================================ */
 document.getElementById('yr').textContent = new Date().getFullYear();
 </script>
